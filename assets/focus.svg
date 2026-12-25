@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 126" width="900" height="126">
+<rect width="900" height="126" rx="16" fill="#0b1424"/>
+<path d="M450 20v86" stroke="#324360"/>
+<g fill="none" stroke-width="3" stroke-linejoin="round"><path stroke="#51e2cf" d="M26 39h10l7-16 9 30 6-14h11"/><path stroke="#79afff" d="M490 27l-12 12 12 12m18-24 12 12-12 12m-5-30-8 36"/></g>
+<g font-family="DejaVu Sans Mono,monospace" font-size="22"><text x="86" y="47" fill="#51e2cf">SOC</text><text x="538" y="47" fill="#79afff">DevSecOps</text></g>
+<g fill="#e6edf3" font-family="DejaVu Sans,sans-serif" font-size="19"><text x="26" y="91">Splunk · Security monitoring</text><text x="478" y="91">Linux · Docker · K8s · GitLab CI/CD</text></g></svg>
